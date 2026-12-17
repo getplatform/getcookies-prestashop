@@ -1,0 +1,19 @@
+{
+    "name": "getcookies/getcookie",
+    "description": "GDPR-compliant cookie consent management for PrestaShop 1.7, 8, and 9",
+    "type": "prestashop-module",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "GetCookie",
+            "email": "support@getcookies.co",
+            "homepage": "https://getcookies.co"
+        }
+    ],
+    "require": {
+        "php": ">=7.2"
+    },
+    "config": {
+        "preferred-install": "dist"
+    }
+}
